@@ -2,9 +2,10 @@ name: Sync Musk Tweets Daily
 
 on:
   schedule:
-    # 每天北京时间早上 08:00 (UTC 00:00) 自动执行
+    # 每天北京时间早上 08:00 (UTC 00:00) 和 16:30 (UTC 08:30, cmj/elontweets 日更后) 自动执行
     - cron: '0 0 * * *'
-  workflow_dispatch: # 支持手动点击随时测试触发
+    - cron: '30 8 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -24,37 +25,59 @@ jobs:
       - name: Fetch and Update Real Musk Tweets
         run: |
           python3 - << 'EOF'
-          import urllib.request, json, ssl, os
+          import urllib.request, csv, io, json, ssl
+          from datetime import datetime
 
           ctx = ssl._create_unverified_context()
-          # 真实的马斯克公开推特全量归档数据源
-          source_url = "https://gist.githubusercontent.com/j4ckxyz/1518890aa6d319d23a516bf14240d2b2/raw/"
+          source_url = "https://raw.githubusercontent.com/cmj/elontweets/master/elonmusk-all-tweets.csv"
 
-          print("正在连接远程马斯克推特数据流...")
+          print("正在连接 cmj/elontweets 持续更新数据源...")
           req = urllib.request.Request(source_url, headers={"User-Agent": "Mozilla/5.0"})
-          with urllib.request.urlopen(req, timeout=20, context=ctx) as resp:
-              raw_tweets = json.loads(resp.read().decode("utf-8"))
+          with urllib.request.urlopen(req, timeout=30, context=ctx) as resp:
+              raw_text = resp.read().decode("utf-8", errors="replace")
 
-          print(f"成功获取原始推文池：{len(raw_tweets)} 条，开始筛选硬核干货...")
+          rows = list(csv.DictReader(io.StringIO(raw_text)))
+          print(f"成功读取全量归档：{len(rows)} 条，开始提取最新原创推文...")
+
+          def parse_count(val):
+              if not val:
+                  return 0
+              try:
+                  return int(float(str(val).replace(",", "").strip()))
+              except ValueError:
+                  return 0
+
+          def fmt_count(n):
+              if n >= 1_000_000:
+                  return f"{n/1_000_000:.1f}M"
+              if n >= 1_000:
+                  return f"{n/1_000:.1f}K"
+              return str(n)
 
           results = []
-          for t in raw_tweets:
-              text = t.get("text", "").strip()
-              # 过滤掉过短的碎片回复（如单一的 'Yes' 或 '@某人'）
-              if len(text) < 35 or text.startswith("@") or "http" in text:
+          for row in reversed(rows):
+              text = (row.get("Text") or "").strip()
+              if not text or text.startswith("@") or text.startswith("RT "):
                   continue
-              
-              tid = t.get("id", "")
-              turl = t.get("url", f"https://x.com/elonmusk/status/{tid}")
-              stats = t.get("stats", {})
-              likes = stats.get("likes", 0)
-              likes_str = f"{likes/1000:.1f}K" if likes >= 1000 else str(likes)
-              retweets = stats.get("retweets", 0)
-              retweets_str = f"{retweets/1000:.1f}K" if retweets >= 1000 else str(retweets)
-              
-              # 智能分类
-              cat = "极客硬核"
+              if len(text) < 25 or text.startswith("http"):
+                  continue
+
+              tid = (row.get("Id") or "").strip()
+              if not tid:
+                  continue
+              turl = (row.get("Url") or f"https://x.com/elonmusk/status/{tid}").strip()
+              likes_str = fmt_count(parse_count(row.get("Likes")))
+              rt_str = fmt_count(parse_count(row.get("ReTweets")))
+
+              raw_date = (row.get("Date") or "").strip()
+              date_str = raw_date[:10]
+              try:
+                  date_str = datetime.strptime(raw_date, "%a %b %d %H:%M:%S UTC %Y").strftime("%Y-%m-%d")
+              except Exception:
+                  pass
+
               lower = text.lower()
+              cat = "极客硬核"
               if any(k in lower for k in ["time", "work", "sleep", "hour", "day", "speed"]):
                   cat = "时间与工作"
               elif any(k in lower for k in ["physics", "first principles", "rule", "law", "truth", "math"]):
@@ -64,25 +87,25 @@ jobs:
 
               results.append({
                   "id": f"tweet-{tid}",
-                  "contentZh": text, # 真实推文原文
+                  "contentZh": text,
                   "contentEn": text,
-                  "dateStr": t.get("created_at", "2025")[:10],
+                  "dateStr": date_str,
                   "category": cat,
                   "likesCount": likes_str,
-                  "repostsCount": retweets_str,
+                  "repostsCount": rt_str,
                   "context": f"马斯克在 X (Twitter) 发布的真实推文，点赞超 {likes_str}。",
-                  "url": turl
+                  "url": turl,
               })
-              
-              # 取最新的 30 条高质量推文
               if len(results) >= 30:
                   break
 
-          print(f"筛选出 {len(results)} 条带真实 X 链接的推文，正在写入 elon_tweets.json...")
-          with open('elon_tweets.json', 'w', encoding='utf-8') as f:
+          if not results:
+              raise RuntimeError("未能从上游解析出有效推文，中止写入")
+
+          with open("elon_tweets.json", "w", encoding="utf-8") as f:
               json.dump(results, f, ensure_ascii=False, indent=2)
 
-          print("写入完成！")
+          print(f"已更新 elon_tweets.json，共 {len(results)} 条，最新日期：{results[0]['dateStr']}")
           EOF
 
       - name: Commit and Push if Changed
