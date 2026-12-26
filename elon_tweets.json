@@ -1,5 +1,93 @@
 [
   {
+    "id": "tweet-2136618679265804741",
+    "contentZh": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots [@Jack_Raines] FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month. Super useful.",
+    "contentEn": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots [@Jack_Raines] FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month. Super useful.",
+    "dateStr": "2026-12-26",
+    "category": "极客硬核",
+    "likesCount": "16.1K",
+    "repostsCount": "1.2K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 16.1K。",
+    "url": "https://x.com/elonmusk/status/2136618679265804741"
+  },
+  {
+    "id": "tweet-2136610716605878511",
+    "contentZh": "SpaceX team has significantly improved power usage of training compute for each successive training run https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+    "contentEn": "SpaceX team has significantly improved power usage of training compute for each successive training run https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+    "dateStr": "2026-12-25",
+    "category": "星际未来",
+    "likesCount": "14.9K",
+    "repostsCount": "1.1K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 14.9K。",
+    "url": "https://x.com/elonmusk/status/2136610716605878511"
+  },
+  {
+    "id": "tweet-2136573696277975253",
+    "contentZh": "True :) [@chribjel] The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup",
+    "contentEn": "True :) [@chribjel] The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup",
+    "dateStr": "2026-12-25",
+    "category": "时间与工作",
+    "likesCount": "11.2K",
+    "repostsCount": "824",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 11.2K。",
+    "url": "https://x.com/elonmusk/status/2136573696277975253"
+  },
+  {
+    "id": "tweet-2136519047244341643",
+    "contentZh": "🥰 [@Rainmaker1973] Christmas at the Matsue Vogel Park, Shimane, Japan [📹 matsuevogelpark] https://video.twimg.com/amplify_video/2128784611672981504/vid/avc1/1280x720/NX2z3bhb-mDI1c2m.mp4",
+    "contentEn": "🥰 [@Rainmaker1973] Christmas at the Matsue Vogel Park, Shimane, Japan [📹 matsuevogelpark] https://video.twimg.com/amplify_video/2128784611672981504/vid/avc1/1280x720/NX2z3bhb-mDI1c2m.mp4",
+    "dateStr": "2026-12-25",
+    "category": "极客硬核",
+    "likesCount": "42.6K",
+    "repostsCount": "3.1K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 42.6K。",
+    "url": "https://x.com/elonmusk/status/2136519047244341643"
+  },
+  {
+    "id": "tweet-2136514383354511629",
+    "contentZh": "Exponential growth is the most powerful force in the Universe [@stats_feed] In 2025, SpaceX conducted more orbital launch attempts than the rest of the world combined. 🚀 SpaceX: 170 🌍 Rest of the world: 159 In 2010, SpaceX launched just twice. Source: Jonathan McDowell, GCAT. https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4",
+    "contentEn": "Exponential growth is the most powerful force in the Universe [@stats_feed] In 2025, SpaceX conducted more orbital launch attempts than the rest of the world combined. 🚀 SpaceX: 170 🌍 Rest of the world: 159 In 2010, SpaceX launched just twice. Source: Jonathan McDowell, GCAT. https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4",
+    "dateStr": "2026-12-25",
+    "category": "星际未来",
+    "likesCount": "16.4K",
+    "repostsCount": "1.6K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 16.4K。",
+    "url": "https://x.com/elonmusk/status/2136514383354511629"
+  },
+  {
+    "id": "tweet-2136508265571721228",
+    "contentZh": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "contentEn": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "dateStr": "2026-12-25",
+    "category": "时间与工作",
+    "likesCount": "38.6K",
+    "repostsCount": "2.5K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 38.6K。",
+    "url": "https://x.com/elonmusk/status/2136508265571721228"
+  },
+  {
+    "id": "tweet-2136487893002559619",
+    "contentZh": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done). [@ray4tesla] In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002. “His logic was very clear. From the very beginning, he https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4",
+    "contentEn": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done). [@ray4tesla] In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002. “His logic was very clear. From the very beginning, he https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4",
+    "dateStr": "2026-12-25",
+    "category": "第一性原理",
+    "likesCount": "26.3K",
+    "repostsCount": "2.1K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 26.3K。",
+    "url": "https://x.com/elonmusk/status/2136487893002559619"
+  },
+  {
+    "id": "tweet-2136480770621358562",
+    "contentZh": "⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️",
+    "contentEn": "⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️",
+    "dateStr": "2026-12-25",
+    "category": "极客硬核",
+    "likesCount": "398.1K",
+    "repostsCount": "27.5K",
+    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 398.1K。",
+    "url": "https://x.com/elonmusk/status/2136480770621358562"
+  },
+  {
     "id": "tweet-2136330436267622853",
     "contentZh": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027 [@0xqinshi] Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control: \"A lot of people in the companies that I talk with are telling me they think it's 2027\" His reason is simple. AI is now better than us at math and coding, the https://video.twimg.com/amplify_video/2134271486030385152/vid/avc1/1920x1080/GrWRaMy26v_7Rv4y.mp4",
     "contentEn": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027 [@0xqinshi] Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control: \"A lot of people in the companies that I talk with are telling me they think it's 2027\" His reason is simple. AI is now better than us at math and coding, the https://video.twimg.com/amplify_video/2134271486030385152/vid/avc1/1920x1080/GrWRaMy26v_7Rv4y.mp4",
@@ -240,93 +328,5 @@
     "repostsCount": "769",
     "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 18.9K。",
     "url": "https://x.com/elonmusk/status/2135785442687795521"
-  },
-  {
-    "id": "tweet-2135784277367533998",
-    "contentZh": "First Cybercab delivery to an external customer [@MattHolm3] Arrived! https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
-    "contentEn": "First Cybercab delivery to an external customer [@MattHolm3] Arrived! https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
-    "dateStr": "2026-12-23",
-    "category": "极客硬核",
-    "likesCount": "65.5K",
-    "repostsCount": "4.3K",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 65.5K。",
-    "url": "https://x.com/elonmusk/status/2135784277367533998"
-  },
-  {
-    "id": "tweet-2135777174116589917",
-    "contentZh": "Catching Super Heavy [@SpaceX] Catching the Super Heavy booster on Starship Flight 16 https://video.twimg.com/amplify_video/2135773041854484480/vid/avc1/3840x2160/QFrKZgJ_7hJ6siCb.mp4",
-    "contentEn": "Catching Super Heavy [@SpaceX] Catching the Super Heavy booster on Starship Flight 16 https://video.twimg.com/amplify_video/2135773041854484480/vid/avc1/3840x2160/QFrKZgJ_7hJ6siCb.mp4",
-    "dateStr": "2026-12-23",
-    "category": "星际未来",
-    "likesCount": "12.4K",
-    "repostsCount": "1.4K",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 12.4K。",
-    "url": "https://x.com/elonmusk/status/2135777174116589917"
-  },
-  {
-    "id": "tweet-2135774321775960291",
-    "contentZh": "Yup [@JessePeltan] China is replacing oil with solar. https://pbs.twimg.com/media/HaPAKgEXwAA1A_U.jpg",
-    "contentEn": "Yup [@JessePeltan] China is replacing oil with solar. https://pbs.twimg.com/media/HaPAKgEXwAA1A_U.jpg",
-    "dateStr": "2026-12-23",
-    "category": "极客硬核",
-    "likesCount": "7.4K",
-    "repostsCount": "754",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 7.4K。",
-    "url": "https://x.com/elonmusk/status/2135774321775960291"
-  },
-  {
-    "id": "tweet-2135769855626531288",
-    "contentZh": "Truth is the first casualty in war [@SpaceX] It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine. To begin, no corporation in the world has done more to support Ukraine than SpaceX → https://spacex.com/updates#ukraine",
-    "contentEn": "Truth is the first casualty in war [@SpaceX] It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine. To begin, no corporation in the world has done more to support Ukraine than SpaceX → https://spacex.com/updates#ukraine",
-    "dateStr": "2026-12-23",
-    "category": "第一性原理",
-    "likesCount": "33.4K",
-    "repostsCount": "3.1K",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 33.4K。",
-    "url": "https://x.com/elonmusk/status/2135769855626531288"
-  },
-  {
-    "id": "tweet-2135766137745137863",
-    "contentZh": "True [@fermatslibrary] Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety. Full reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit. But how cheap can it get? Here's the theoretical minimum cost per kg https://pbs.twimg.com/media/HaODUieWYAAAPap.jpg",
-    "contentEn": "True [@fermatslibrary] Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety. Full reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit. But how cheap can it get? Here's the theoretical minimum cost per kg https://pbs.twimg.com/media/HaODUieWYAAAPap.jpg",
-    "dateStr": "2026-12-23",
-    "category": "时间与工作",
-    "likesCount": "5.2K",
-    "repostsCount": "673",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 5.2K。",
-    "url": "https://x.com/elonmusk/status/2135766137745137863"
-  },
-  {
-    "id": "tweet-2135631519498817567",
-    "contentZh": "❤️ [@travisk] Cybercabs are 🤌🏼.. quickly becoming my daily driver in austin",
-    "contentEn": "❤️ [@travisk] Cybercabs are 🤌🏼.. quickly becoming my daily driver in austin",
-    "dateStr": "2026-12-23",
-    "category": "极客硬核",
-    "likesCount": "1.9K",
-    "repostsCount": "217",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 1.9K。",
-    "url": "https://x.com/elonmusk/status/2135631519498817567"
-  },
-  {
-    "id": "tweet-2135563076351185127",
-    "contentZh": "SpaceX began with a Mariachi Band party [@brivael] Started From the Bottom https://pbs.twimg.com/media/HaK7eW9WwAA-bMV.jpg",
-    "contentEn": "SpaceX began with a Mariachi Band party [@brivael] Started From the Bottom https://pbs.twimg.com/media/HaK7eW9WwAA-bMV.jpg",
-    "dateStr": "2026-12-23",
-    "category": "星际未来",
-    "likesCount": "11.1K",
-    "repostsCount": "951",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 11.1K。",
-    "url": "https://x.com/elonmusk/status/2135563076351185127"
-  },
-  {
-    "id": "tweet-2135562065960137127",
-    "contentZh": "Doesn’t sound like the humans are fully in control [@JoshAEngels] I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned.",
-    "contentEn": "Doesn’t sound like the humans are fully in control [@JoshAEngels] I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned.",
-    "dateStr": "2026-12-23",
-    "category": "时间与工作",
-    "likesCount": "11.9K",
-    "repostsCount": "1.1K",
-    "context": "马斯克在 X (Twitter) 发布的真实推文，点赞超 11.9K。",
-    "url": "https://x.com/elonmusk/status/2135562065960137127"
   }
 ]
